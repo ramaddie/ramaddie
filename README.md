@@ -4,15 +4,15 @@ Software engineer in Atlanta with 8 years in FinTech.
  
 At Elavon, I led the integration of Ravelin's machine learning fraud engine into the payment and fraud gateways, and later owned the architecture for fraud and tokenization services handling millions of transactions daily.
  
-**What I've work on**
-- Payments, Real-time fraud decisioning and 3DS2 authentication
+**What I work on**
+- Payments, real-time fraud decisioning and 3DS2 authentication
 - Tokenization, PCI DSS and SCA compliance
 - Java, Spring Boot, Kafka and AWS
  
 **Project**
 - [Agentic commerce mock](https://github.com/ramaddie/demoApp): a Spring Boot checkout flow loosely modeled on UCP and AP2, with idempotent payments and single-use checkout mandates
  
-[Checkout My LinkedIn](https://www.linkedin.com/in/maddie-ravichandran)
+[Check out My LinkedIn](https://www.linkedin.com/in/maddie-ravichandran)
  
 
 <!--
