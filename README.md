@@ -1,6 +1,6 @@
 ## Hi, I'm Maddie 👋
  
-Software engineer in Atlanta with 8 years in FinTech.
+Software engineer in Atlanta with 8 years in payments and fraud.
  
 At Elavon, I led the integration of Ravelin's machine learning fraud engine into the payment and fraud gateways, and later owned the architecture for fraud and tokenization services handling millions of transactions daily.
  
